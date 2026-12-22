@@ -1,7 +1,7 @@
 {
-  "version": 27,
-  "shortVersion": "v27",
-  "notes": "Testlauf der neuen Update-Funktion. Kleara aktualisiert sich jetzt selbst über GitHub.",
-  "url": "https://raw.githubusercontent.com/gwydczjg8p-gif/KlearaDesk-releases/main/KlearaDesk.zip",
-  "signature": "4AhAXFHjSl8d07aUnD2mlpOpBFQrw7vBftEq21SvQ6gMzE7KEsMyDlN+SI0y8ON5kVk87kkpENf208DY8QkbBw=="
+  "version": 28,
+  "shortVersion": "v28",
+  "notes": "Neu: viel stärkerer Schutz – auch vor KI-Angriffen, Passwort-Dieben, gefälschten Apps und Erpressern. Gefährliche Programme werden automatisch gestoppt und weggesperrt. Dazu ein einfacheres, ruhigeres Design und neue Werkzeuge zum Aufräumen. Behoben: Fehlalarm beim ersten Start.",
+  "url": "https://raw.githubusercontent.com/gwydczjg8p-gif/KlearaDesk-releases/a8f23576910f25d3af3ff3a929cf8c19bf04940a/KlearaDesk.zip",
+  "signature": "dGy8JH+/db4ZNuB1Ydn4qBz6Olb1bkufoaVYwIDW38lkM6JdqUc+rkf6ToUhmmUsy/l7fjtXbr+PAozWPil6AQ=="
 }
