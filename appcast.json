@@ -1,7 +1,7 @@
 {
-  "version": 29,
-  "shortVersion": "v29",
-  "notes": "Kleara ist jetzt ruhiger und einfacher: Ein Knopf prüft, räumt auf und hält Apps aktuell. Neu ist auch „Mit Kleara prüfen“ per Rechtsklick. Dazu kleine Verbesserungen.",
-  "url": "https://raw.githubusercontent.com/gwydczjg8p-gif/KlearaDesk-releases/4d0fcbd676d1fa104f50e5479c3dac68f622a5b0/KlearaDesk.zip",
-  "signature": "MZWzzU/4+oxBoMv4ybLt801X8ob/FR9TC4q3X9zwimugvi3pcmsPTBacnQqY3K2DZRB6fHmetb6qFvRm0+mkCw=="
+  "version": 33,
+  "shortVersion": "v33",
+  "notes": "Mehr Schutz, schneller und zuverlässiger. Dazu viele kleine Verbesserungen.",
+  "url": "https://raw.githubusercontent.com/gwydczjg8p-gif/KlearaDesk-releases/a5985aea9aedca8e778584789a87654bf3dd02f6/KlearaDesk.zip",
+  "signature": "voQtPwVxkQlmv5v7lA/GnIiXSOVDTIm+KQXCXqa2de+CkcWjm0PgtRGL2CWaN+jXQC7dlIkJT95EPrAQgrfWDw=="
 }
