@@ -1,7 +1,7 @@
 {
-  "version": 36,
-  "shortVersion": "v36",
-  "notes": "Kleara meldet sich nur noch, wenn es wirklich wichtig ist.",
-  "url": "https://raw.githubusercontent.com/gwydczjg8p-gif/KlearaDesk-releases/5c6d0d0f51c6a56c11c23045bc1ac500ec2a7f10/KlearaDesk.zip",
-  "signature": "95pYqhEWXM6CRI7Ett9eFCb8z04kM9JXXWdxL4WguE/pdOJoOcDdziDE/6x+bqk0Be3G9fhQdk7pEV/XFzriCw=="
+  "version": 37,
+  "shortVersion": "v37",
+  "notes": "Neu: Zurückholen. Kleara findet gelöschte und formatierte Dateien wieder.",
+  "url": "https://raw.githubusercontent.com/gwydczjg8p-gif/KlearaDesk-releases/a7d057055702e03a4cf4fa663c9d1db0542eb801/KlearaDesk.zip",
+  "signature": "ll3nRfa+DYlUsr9D/Clpq7ByNWU+bJXaGOwlNX1tLOPgmMB6fCRIF7c1SPE0Qt7KJBzVQNQJSqQJ6oYZXS7NBg=="
 }
